@@ -1,0 +1,24 @@
+<header class="masthead">
+  <div class="masthead__inner">
+    <nav id="site-nav" aria-label="Main">
+      <a class="site-title" href="{{ '/' | relative_url }}">{{ site.title }}</a>
+      <div class="nav-links">
+        {% for link in site.data.navigation %}
+          {% unless link.sidebar_only %}
+            <a href="{{ '/' | relative_url }}#{{ link.id }}" data-i18n="{{ link.key }}">{{ link.title }}</a>
+          {% endunless %}
+        {% endfor %}
+      </div>
+      <button type="button" aria-label="Menu" aria-controls="nav-overflow" aria-expanded="false" hidden>
+        <span aria-hidden="true"></span>
+      </button>
+      <div id="nav-overflow" hidden></div>
+    </nav>
+    {% if page.url == "/" %}
+      <div class="resume-language" role="group" aria-label="Language">
+        <button class="resume-language__button is-active" type="button" data-resume-lang-button="en" aria-pressed="true">EN</button>
+        <button class="resume-language__button" type="button" data-resume-lang-button="zh" aria-pressed="false">中文</button>
+      </div>
+    {% endif %}
+  </div>
+</header>

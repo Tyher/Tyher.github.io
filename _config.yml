@@ -1,0 +1,33 @@
+title: Yuhong Tan
+description: "Master's student in Automation at Shanghai Jiao Tong University, focusing on autonomous driving, multi-agent scheduling, and robotic fleet systems."
+url: https://tyher.github.io
+baseurl: ""
+lang: en-US
+repository: Tyher/Tyher.github.io
+theme: null
+
+include: [_pages]
+exclude: [Gemfile, Gemfile.lock, LICENSE, README.md, vendor]
+
+collections:
+  publications:
+    output: true
+
+defaults:
+  - scope:
+      path: ""
+      type: publications
+    values:
+      layout: default
+
+sass:
+  style: compressed
+
+plugins: &plugins
+  - jekyll-redirect-from
+  - jekyll-seo-tag
+  - jekyll-sitemap
+whitelist: *plugins
+
+redirect_from:
+  json: false

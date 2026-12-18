@@ -1,0 +1,16 @@
+- title: Biography
+  id: biography
+  key: nav.biography
+- title: Work Experience
+  id: work-experience
+  key: nav.work
+- title: Projects
+  id: projects
+  key: nav.projects
+  sidebar_only: true
+- title: Publications
+  id: publications
+  key: nav.publications
+- title: Awards
+  id: awards
+  key: nav.awards
